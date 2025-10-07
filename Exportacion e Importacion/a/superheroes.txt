@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "nombreSuperheroe": "Spiderman",
+    "nombreReal": "Peter Parker",
+    "nombreSociedad": "Vigilante",
+    "edad": 25,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Radioactiva",
+    "poder": [
+      "Trepar paredes",
+      "Sentido arácnido",
+      "Super fuerza",
+      "Agilidad"
+    ],
+    "habilidadEspecial": "Redes de telaraña",
+    "aliado": [
+      "Ironman"
+    ],
+    "enemigo": [
+      "Duende Verde"
+    ]
+  },
+  {
+    "id": 2,
+    "nombreSuperheroe": "Ironman",
+    "nombreReal": "Tony Stark",
+    "nombreSociedad": "Vigilante",
+    "edad": 45,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Dependencia de la armadura",
+    "poder": [
+      "Tecnología avanzada",
+      "Vuelo",
+      "Rayos repulsores"
+    ],
+    "habilidadEspecial": "Inteligencia superior",
+    "aliado": [
+      "Spiderman",
+      "Capitán América"
+    ],
+    "enemigo": [
+      "Thanos"
+    ]
+  },
+  {
+    "id": 3,
+    "nombreSuperheroe": "Superman",
+    "nombreReal": "Clark Kent",
+    "nombreSociedad": "Liga de la Justicia",
+    "edad": 35,
+    "planetaOrigen": "Krypton",
+    "debilidad": "Kryptonita",
+    "poder": [
+      "Super fuerza",
+      "Vuelo",
+      "Visión de calor",
+      "Invulnerabilidad"
+    ],
+    "habilidadEspecial": "Visión de rayos X",
+    "aliado": [
+      "Batman",
+      "Wonder Woman"
+    ],
+    "enemigo": [
+      "Lex Luthor"
+    ]
+  }
+]

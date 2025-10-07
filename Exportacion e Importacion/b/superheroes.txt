@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "nombreSuperheroe": "Spiderman",
+    "nombreReal": "Peter Parker",
+    "nombreSociedad": "Vigilante",
+    "edad": 25,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Radioactiva",
+    "poder": [
+      "Trepar paredes",
+      "Sentido arácnido",
+      "Super fuerza",
+      "Agilidad"
+    ],
+    "habilidadEspecial": "Redes de telaraña",
+    "aliado": [
+      "Ironman"
+    ],
+    "enemigo": [
+      "Duende Verde"
+    ]
+  },
+  {
+    "id": 2,
+    "nombreSuperheroe": "Ironman",
+    "nombreReal": "Tony Stark",
+    "nombreSociedad": "Vigilante",
+    "edad": 45,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Dependencia de la armadura",
+    "poder": [
+      "Tecnología avanzada",
+      "Vuelo",
+      "Rayos repulsores"
+    ],
+    "habilidadEspecial": "Inteligencia superior",
+    "aliado": [
+      "Spiderman",
+      "Capitán América"
+    ],
+    "enemigo": [
+      "Thanos"
+    ]
+  },
+  {
+    "id": 3,
+    "nombreSuperheroe": "Superman",
+    "nombreReal": "Clark Kent",
+    "nombreSociedad": "Liga de la Justicia",
+    "edad": 35,
+    "planetaOrigen": "Krypton",
+    "debilidad": "Kryptonita",
+    "poder": [
+      "Super fuerza",
+      "Vuelo",
+      "Visión de calor",
+      "Invulnerabilidad"
+    ],
+    "habilidadEspecial": "Visión de rayos X",
+    "aliado": [
+      "Batman",
+      "Wonder Woman"
+    ],
+    "enemigo": [
+      "Lex Luthor"
+    ]
+  },
+  {
+    "id": 6,
+    "nombreSuperheroe": "Hulk",
+    "nombreReal": "Bruce Banner",
+    "nombreSociedad": "Los Vengadores",
+    "edad": 42,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Pierde control cuando se enoja",
+    "poder": [
+      "Super fuerza ilimitada",
+      "Regeneración",
+      "Invulnerabilidad"
+    ],
+    "habilidadEspecial": "Se vuelve más fuerte con la ira",
+    "aliado": [
+      "Thor",
+      "Iron Man"
+    ],
+    "enemigo": [
+      "Abominación",
+      "Red Hulk"
+    ]
+  },
+  {
+    "id": 7,
+    "nombreSuperheroe": "Thor",
+    "nombreReal": "Thor Odinson",
+    "nombreSociedad": "Los Vengadores",
+    "edad": 1500,
+    "planetaOrigen": "Asgard",
+    "debilidad": "Arrogancia",
+    "poder": [
+      "Control del rayo",
+      "Super fuerza",
+      "Inmortalidad"
+    ],
+    "habilidadEspecial": "Mjolnir (martillo mágico)",
+    "aliado": [
+      "Hulk",
+      "Capitán América"
+    ],
+    "enemigo": [
+      "Loki",
+      "Hela"
+    ]
+  },
+  {
+    "id": 8,
+    "nombreSuperheroe": "Flash",
+    "nombreReal": "Barry Allen",
+    "nombreSociedad": "Liga de la Justicia",
+    "edad": 28,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Alto metabolismo",
+    "poder": [
+      "Super velocidad",
+      "Viajar en el tiempo",
+      "Atravesar objetos"
+    ],
+    "habilidadEspecial": "Fuerza de velocidad",
+    "aliado": [
+      "Superman",
+      "Green Lantern"
+    ],
+    "enemigo": [
+      "Reverse Flash",
+      "Zoom"
+    ]
+  },
+  {
+    "id": 9,
+    "nombreSuperheroe": "Black Widow",
+    "nombreReal": "Natasha Romanoff",
+    "nombreSociedad": "Los Vengadores",
+    "edad": 35,
+    "planetaOrigen": "Tierra",
+    "debilidad": "Mortal ordinaria",
+    "poder": [
+      "Espionaje experto",
+      "Artes marciales",
+      "Combate táctico"
+    ],
+    "habilidadEspecial": "Infiltración",
+    "aliado": [
+      "Hawkeye",
+      "Capitán América"
+    ],
+    "enemigo": [
+      "Taskmaster",
+      "Red Room"
+    ]
+  },
+  {
+    "id": 10,
+    "nombreSuperheroe": "Aquaman",
+    "nombreReal": "Arthur Curry",
+    "nombreSociedad": "Liga de la Justicia",
+    "edad": 38,
+    "planetaOrigen": "Atlantis",
+    "debilidad": "Deshidratación prolongada",
+    "poder": [
+      "Respirar bajo el agua",
+      "Super fuerza",
+      "Comunicación marina"
+    ],
+    "habilidadEspecial": "Control de vida marina",
+    "aliado": [
+      "Superman",
+      "Wonder Woman"
+    ],
+    "enemigo": [
+      "Black Manta",
+      "Ocean Master"
+    ]
+  }
+]
